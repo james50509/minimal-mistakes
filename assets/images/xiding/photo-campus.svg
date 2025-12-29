@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">南海學園實景佔位圖</title>
+  <desc id="desc">請替換為實際上傳的南海學園/校園建築照片。</desc>
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2e75b6" />
+      <stop offset="100%" stop-color="#0f2339" />
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#grad)" />
+  <rect y="620" width="1600" height="280" fill="#0f866f" opacity="0.9" />
+  <rect x="120" y="220" width="520" height="420" fill="#f4f7fb" opacity="0.9" stroke="#0f2339" stroke-width="8" />
+  <rect x="740" y="160" width="640" height="520" fill="#f4f7fb" opacity="0.9" stroke="#0f2339" stroke-width="8" />
+  <text x="150" y="470" fill="#0f2339" font-size="48" font-family="'Noto Sans TC', 'PingFang TC', sans-serif" font-weight="700">請替換為實景照片</text>
+  <text x="150" y="540" fill="#0f2339" font-size="34" font-family="'Noto Sans TC', 'PingFang TC', sans-serif">檔名：assets/images/xiding/photo-campus.svg</text>
+  <text x="770" y="420" fill="#0f2339" font-size="42" font-family="'Noto Sans TC', 'PingFang TC', sans-serif" font-weight="700">南海學園 / 校園立面</text>
+  <text x="770" y="480" fill="#0f2339" font-size="30" font-family="'Noto Sans TC', 'PingFang TC', sans-serif">可直接以 JPG/PNG 覆蓋此檔名</text>
+</svg>
