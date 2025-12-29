@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">圓頂建築與塔樓遠景</title>
+  <desc id="desc">可替換的佔位圖，請用您的實景照片覆蓋。</desc>
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6fb8ff" />
+      <stop offset="100%" stop-color="#d8f3ff" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#sky2)" />
+  <rect y="520" width="1200" height="230" fill="#10304c" />
+  <rect x="180" y="240" width="380" height="300" rx="60" fill="#284d6d" />
+  <rect x="220" y="270" width="300" height="200" fill="#f5d48f" opacity="0.9" />
+  <rect x="220" y="330" width="300" height="12" fill="#f5d48f" />
+  <rect x="680" y="180" width="140" height="380" rx="12" fill="#1f3e5c" />
+  <rect x="705" y="210" width="90" height="320" fill="#dbe7f5" opacity="0.9" />
+  <rect x="704" y="260" width="92" height="10" fill="#1f3e5c" />
+  <rect x="704" y="320" width="92" height="10" fill="#1f3e5c" />
+  <rect x="704" y="380" width="92" height="10" fill="#1f3e5c" />
+  <rect x="704" y="440" width="92" height="10" fill="#1f3e5c" />
+  <circle cx="320" cy="540" r="110" fill="#0f5d36" />
+  <circle cx="420" cy="560" r="120" fill="#0c492b" />
+  <circle cx="520" cy="540" r="110" fill="#0f6a3b" />
+  <text x="50%" y="650" text-anchor="middle" fill="#f6f8fb" font-family="" font-size="28">請覆蓋成您的圓頂建築照片 (photo-02)</text>
+</svg>

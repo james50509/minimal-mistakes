@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">塔樓環景與山景遠眺</title>
+  <desc id="desc">佔位圖，請覆蓋為您的塔樓與山景照片。</desc>
+  <defs>
+    <linearGradient id="sky4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7bc6ff" />
+      <stop offset="100%" stop-color="#d7f2ff" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#sky4)" />
+  <path d="M0 420 Q200 360 400 410 T800 410 T1200 400 V750 H0Z" fill="#5ea36e" />
+  <path d="M0 380 Q260 300 520 360 T1040 350 T1200 330 V750 H0Z" fill="#4c8b60" />
+  <rect x="740" y="140" width="140" height="420" rx="14" fill="#1f3e5c" />
+  <rect x="765" y="170" width="90" height="360" fill="#dbe7f5" opacity="0.9" />
+  <rect x="765" y="220" width="90" height="10" fill="#1f3e5c" />
+  <rect x="765" y="280" width="90" height="10" fill="#1f3e5c" />
+  <rect x="765" y="340" width="90" height="10" fill="#1f3e5c" />
+  <rect x="765" y="400" width="90" height="10" fill="#1f3e5c" />
+  <rect x="765" y="460" width="90" height="10" fill="#1f3e5c" />
+  <rect x="765" y="520" width="90" height="10" fill="#1f3e5c" />
+  <circle cx="220" cy="520" r="110" fill="#0f5d37" />
+  <circle cx="320" cy="540" r="120" fill="#0c492a" />
+  <circle cx="430" cy="520" r="115" fill="#0f6b3b" />
+  <text x="50%" y="650" text-anchor="middle" fill="#f6f8fb" font-family="" font-size="28">請覆蓋成您的山景實拍 (photo-04)</text>
+</svg>

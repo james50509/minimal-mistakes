@@ -151,6 +151,42 @@
   }
 }
 
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.4rem;
+
+  figure {
+    margin: 0;
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid #e6eef5;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+  }
+
+  img {
+    width: 100%;
+    display: block;
+    height: 200px;
+    object-fit: cover;
+    background: #f6f8fb;
+  }
+
+  figcaption {
+    padding: 0.9rem 1rem;
+    font-size: 0.95rem;
+    color: #0f2339;
+  }
+}
+
+.note {
+  font-size: 0.95rem;
+  color: #4a5b72;
+  margin-top: 1rem;
+}
+
 .features-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));

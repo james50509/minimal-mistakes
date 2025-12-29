@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">南海學園紅磚建築與荷花池</title>
+  <desc id="desc">此圖為可替換的佔位圖，請將檔案改為您的實景照片。</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7ec7ff" />
+      <stop offset="100%" stop-color="#d8f1ff" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#sky)" />
+  <rect y="530" width="1200" height="220" fill="#0f273c" />
+  <rect x="140" y="220" width="360" height="260" rx="8" fill="#b12d3a" />
+  <rect x="170" y="250" width="300" height="200" fill="#f5d6c1" opacity="0.9" />
+  <rect x="200" y="480" width="240" height="16" fill="#9b1c29" />
+  <rect x="180" y="510" width="280" height="12" fill="#7e1622" />
+  <rect x="560" y="180" width="220" height="320" rx="14" fill="#1f4c72" />
+  <rect x="585" y="210" width="170" height="270" fill="#dbe7f5" opacity="0.9" />
+  <circle cx="240" cy="540" r="110" fill="#0f5c35" />
+  <circle cx="340" cy="560" r="120" fill="#0c492a" />
+  <circle cx="460" cy="550" r="110" fill="#0f6a3b" />
+  <text x="50%" y="650" text-anchor="middle" fill="#f6f8fb" font-family="" font-size="28">請將此檔替換為您的荷花池實景照片 (photo-01)</text>
+</svg>

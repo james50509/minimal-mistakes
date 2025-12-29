@@ -24,6 +24,32 @@ feature_row:
 
 {% include feature_row %}
 
+<section id="gallery" class="block">
+  <div class="block__inner">
+    <h2>實景照片</h2>
+    <p>使用您提供的實景照片呈現建築量體、南海學園周邊與植景街廓。</p>
+    <div class="photo-grid">
+      <figure>
+        <img src="/assets/images/xiding/photo-01.svg" alt="南海學園紅磚建築與荷花池" loading="lazy">
+        <figcaption>南海學園紅磚建築與荷花池</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/images/xiding/photo-02.svg" alt="圓頂建築與塔樓遠景" loading="lazy">
+        <figcaption>圓頂建築與塔樓遠景</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/images/xiding/photo-03.svg" alt="塔樓與庭院綠意" loading="lazy">
+        <figcaption>塔樓與庭院綠意</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/images/xiding/photo-04.svg" alt="塔樓環景與山景遠眺" loading="lazy">
+        <figcaption>塔樓環景與山景遠眺</figcaption>
+      </figure>
+    </div>
+    <p class="note">若要改成您的原始照片，只要將檔案覆蓋到 <code>assets/images/xiding/photo-0*.svg</code>（可用同名 JPG/PNG）並重新建置即可。</p>
+  </div>
+</section>
+
 <section id="highlights" class="block block--contrast">
   <div class="block__inner">
     <h2>建築亮點</h2>
