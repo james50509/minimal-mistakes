@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 810" role="img" aria-labelledby="title desc">
+  <title id="title">熙鼎九籤示意封面</title>
+  <desc id="desc">極簡風格的建築剪影與樹木，搭配藍天與漸層色塊。</desc>
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4CA3E8" />
+      <stop offset="100%" stop-color="#C7E7FF" />
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dff2ff" stop-opacity="0.85" />
+      <stop offset="1" stop-color="#a9d1ff" stop-opacity="0.9" />
+    </linearGradient>
+    <linearGradient id="sunset" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fcb045" stop-opacity="0.6" />
+      <stop offset="1" stop-color="#fd1d1d" stop-opacity="0.6" />
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="810" fill="url(#sky)" />
+  <rect y="620" width="1440" height="190" fill="#0f2b46" />
+  <rect y="640" width="1440" height="170" fill="#0e2339" />
+  <rect x="180" y="280" width="240" height="360" rx="12" fill="#1a3b5f" />
+  <rect x="205" y="305" width="190" height="310" fill="url(#glass)" opacity="0.9" />
+  <rect x="205" y="335" width="190" height="6" fill="#1a3b5f" />
+  <rect x="205" y="405" width="190" height="6" fill="#1a3b5f" />
+  <rect x="205" y="475" width="190" height="6" fill="#1a3b5f" />
+  <rect x="205" y="545" width="190" height="6" fill="#1a3b5f" />
+  <rect x="460" y="240" width="280" height="420" rx="16" fill="#1e4b70" />
+  <rect x="485" y="265" width="230" height="370" fill="url(#glass)" opacity="0.9" />
+  <rect x="485" y="305" width="230" height="8" fill="#1e4b70" />
+  <rect x="485" y="375" width="230" height="8" fill="#1e4b70" />
+  <rect x="485" y="445" width="230" height="8" fill="#1e4b70" />
+  <rect x="485" y="515" width="230" height="8" fill="#1e4b70" />
+  <rect x="485" y="585" width="230" height="8" fill="#1e4b70" />
+  <rect x="830" y="180" width="220" height="480" rx="16" fill="#16385c" />
+  <rect x="855" y="205" width="170" height="430" fill="url(#glass)" opacity="0.9" />
+  <rect x="855" y="245" width="170" height="10" fill="#16385c" />
+  <rect x="855" y="315" width="170" height="10" fill="#16385c" />
+  <rect x="855" y="385" width="170" height="10" fill="#16385c" />
+  <rect x="855" y="455" width="170" height="10" fill="#16385c" />
+  <rect x="855" y="525" width="170" height="10" fill="#16385c" />
+  <rect x="855" y="595" width="170" height="10" fill="#16385c" />
+  <rect x="1090" y="230" width="80" height="430" rx="8" fill="#0f2b46" />
+  <rect x="1098" y="245" width="64" height="400" fill="#d9e9f5" opacity="0.7" />
+  <circle cx="1180" cy="210" r="90" fill="#0c8a74" />
+  <circle cx="1200" cy="220" r="80" fill="#0fa28c" opacity="0.9" />
+  <circle cx="1210" cy="220" r="60" fill="#12b89f" opacity="0.9" />
+  <circle cx="230" cy="620" r="90" fill="#0f5d37" />
+  <circle cx="320" cy="640" r="110" fill="#0c4b2d" />
+  <circle cx="420" cy="640" r="90" fill="#146b40" />
+  <circle cx="1020" cy="630" r="120" fill="#0f5d37" />
+  <circle cx="1140" cy="630" r="110" fill="#0c4b2d" />
+  <circle cx="1240" cy="630" r="100" fill="#146b40" />
+  <rect x="0" y="610" width="1440" height="12" fill="#f7c66f" opacity="0.7" />
+  <rect x="0" y="598" width="1440" height="12" fill="url(#sunset)" />
+</svg>

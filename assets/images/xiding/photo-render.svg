@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">高樓遠景佔位圖</title>
+  <desc id="desc">請替換為高樓遠景或鳥瞰示意照片。</desc>
+  <defs>
+    <linearGradient id="grad4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4ca3e8" />
+      <stop offset="100%" stop-color="#0f2339" />
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#grad4)" />
+  <rect x="260" y="180" width="1080" height="520" fill="#f4f7fb" opacity="0.92" stroke="#0f2339" stroke-width="8" />
+  <text x="320" y="460" fill="#0f2339" font-size="52" font-family="'Noto Sans TC', 'PingFang TC', sans-serif" font-weight="700">請替換為遠景/渲染照片</text>
+  <text x="320" y="520" fill="#0f2339" font-size="32" font-family="'Noto Sans TC', 'PingFang TC', sans-serif">檔名：assets/images/xiding/photo-render.svg</text>
+</svg>

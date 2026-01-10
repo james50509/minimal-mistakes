@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">塔樓外觀佔位圖</title>
+  <desc id="desc">請替換為實際塔樓外觀照片。</desc>
+  <defs>
+    <linearGradient id="grad3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f5d92" />
+      <stop offset="100%" stop-color="#0f2339" />
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#grad3)" />
+  <rect x="220" y="160" width="1160" height="560" fill="#f4f7fb" opacity="0.92" stroke="#0f2339" stroke-width="8" />
+  <text x="280" y="460" fill="#0f2339" font-size="52" font-family="'Noto Sans TC', 'PingFang TC', sans-serif" font-weight="700">請替換為塔樓外觀照片</text>
+  <text x="280" y="520" fill="#0f2339" font-size="32" font-family="'Noto Sans TC', 'PingFang TC', sans-serif">檔名：assets/images/xiding/photo-exterior.svg</text>
+</svg>
