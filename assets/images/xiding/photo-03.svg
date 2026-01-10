@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">塔樓與庭院綠意</title>
+  <desc id="desc">佔位圖，請覆蓋為您的塔樓庭院實景。</desc>
+  <defs>
+    <linearGradient id="sky3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7ad0ff" />
+      <stop offset="100%" stop-color="#e5f7ff" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#sky3)" />
+  <rect y="520" width="1200" height="230" fill="#0f273c" />
+  <rect x="160" y="160" width="160" height="420" rx="16" fill="#1f3f60" />
+  <rect x="185" y="190" width="110" height="360" fill="#dbe8f4" opacity="0.9" />
+  <rect x="185" y="240" width="110" height="10" fill="#1f3f60" />
+  <rect x="185" y="300" width="110" height="10" fill="#1f3f60" />
+  <rect x="185" y="360" width="110" height="10" fill="#1f3f60" />
+  <rect x="185" y="420" width="110" height="10" fill="#1f3f60" />
+  <rect x="185" y="480" width="110" height="10" fill="#1f3f60" />
+  <rect x="380" y="460" width="220" height="30" fill="#f6c670" />
+  <rect x="390" y="490" width="200" height="20" fill="#ffe0a4" />
+  <circle cx="320" cy="540" r="110" fill="#0f5b35" />
+  <circle cx="420" cy="560" r="120" fill="#0c4929" />
+  <circle cx="520" cy="540" r="110" fill="#0f6a3b" />
+  <text x="50%" y="650" text-anchor="middle" fill="#f6f8fb" font-family="" font-size="28">請覆蓋成您的塔樓與庭院照片 (photo-03)</text>
+</svg>

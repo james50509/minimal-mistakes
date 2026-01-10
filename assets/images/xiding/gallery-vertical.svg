@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">垂直塔樓意象</title>
+  <desc id="desc">綠意環繞的高層塔樓插畫。</desc>
+  <defs>
+    <linearGradient id="sky3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5cb9ff" />
+      <stop offset="100%" stop-color="#d6f1ff" />
+    </linearGradient>
+    <linearGradient id="tower2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b4f68" />
+      <stop offset="100%" stop-color="#1f2f45" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#sky3)" />
+  <rect y="520" width="1200" height="200" fill="#0f273c" />
+  <g transform="translate(470,120)">
+    <rect x="0" y="0" width="160" height="480" rx="18" fill="url(#tower2)" />
+    <rect x="20" y="30" width="120" height="420" fill="#e4eef5" opacity="0.9" />
+    <rect x="20" y="80" width="120" height="10" fill="#2a3f57" />
+    <rect x="20" y="140" width="120" height="10" fill="#2a3f57" />
+    <rect x="20" y="200" width="120" height="10" fill="#2a3f57" />
+    <rect x="20" y="260" width="120" height="10" fill="#2a3f57" />
+    <rect x="20" y="320" width="120" height="10" fill="#2a3f57" />
+    <rect x="20" y="380" width="120" height="10" fill="#2a3f57" />
+    <rect x="20" y="440" width="120" height="10" fill="#2a3f57" />
+    <rect x="-30" y="440" width="220" height="20" fill="#f1c574" />
+    <rect x="-20" y="460" width="200" height="16" fill="#f9dd9c" />
+  </g>
+  <g transform="translate(250,260)">
+    <rect x="0" y="120" width="140" height="220" rx="12" fill="#183758" />
+    <rect x="18" y="150" width="104" height="170" fill="#dce9f3" opacity="0.88" />
+    <rect x="18" y="200" width="104" height="10" fill="#183758" />
+    <rect x="18" y="260" width="104" height="10" fill="#183758" />
+  </g>
+  <g fill="#0b7c55">
+    <circle cx="180" cy="520" r="80" />
+    <circle cx="260" cy="540" r="90" />
+    <circle cx="350" cy="520" r="85" />
+    <circle cx="620" cy="550" r="120" />
+    <circle cx="760" cy="530" r="110" />
+    <circle cx="920" cy="540" r="105" />
+    <circle cx="1060" cy="520" r="90" />
+  </g>
+</svg>

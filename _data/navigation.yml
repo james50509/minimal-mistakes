@@ -1,12 +1,12 @@
 # main links
 main:
-  - title: "Quick-Start Guide"
-    url: https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/
-  # - title: "About"
-  #   url: https://mmistakes.github.io/minimal-mistakes/about/
-  # - title: "Sample Posts"
-  #   url: /year-archive/
-  # - title: "Sample Collections"
-  #   url: /collection-archive/
-  # - title: "Sitemap"
-  #   url: /sitemap/
+  - title: "亮點"
+    url: "#highlights"
+  - title: "地段"
+    url: "#location"
+  - title: "格局"
+    url: "#plans"
+  - title: "生活機能"
+    url: "#amenities"
+  - title: "聯絡預約"
+    url: "#contact"
