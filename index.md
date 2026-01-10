@@ -3,20 +3,20 @@ layout: home
 title: "熙鼎九籤｜南海學園靜巷塔樓宅"
 author_profile: false
 header:
-  overlay_image: /assets/images/xiding/hero-campus.svg
+  overlay_image: "{{ '/assets/images/xiding/hero-campus.svg' | relative_url }}"
   overlay_filter: 0.2
   caption: "靜巷塔樓・南海學園人文視野"
 excerpt: "南海學園靜巷塔樓，遠眺山景、近享綠意，為理想日常預留寧靜與高度。"
 feature_row:
-  - image_path: /assets/images/xiding/gallery-vertical.svg
+  - image_path: "{{ '/assets/images/xiding/gallery-vertical.svg' | relative_url }}"
     alt: "垂直塔樓意象"
     title: "靜巷塔樓"
     excerpt: "12戶純住塔樓，獨立層次與對景採光，降低干擾、提升私密度。"
-  - image_path: /assets/images/xiding/gallery-campus.svg
+  - image_path: "{{ '/assets/images/xiding/gallery-campus.svg' | relative_url }}"
     alt: "南海學園意象"
     title: "南海學園風景線"
     excerpt: "鄰近國家圖書館、植物園與學院建築，步行即可抵達人文綠帶。"
-  - image_path: /assets/images/xiding/gallery-amenity.svg
+  - image_path: "{{ '/assets/images/xiding/gallery-amenity.svg' | relative_url }}"
     alt: "景觀與生活配套"
     title: "森景環抱"
     excerpt: "環景陽台與綠樹街廓，將日常光影、風與植栽一併收藏。"
@@ -31,33 +31,33 @@ feature_row:
     <div class="photo-grid">
       <figure>
         <picture>
-          <source srcset="/assets/images/xiding/photo-01.jpg" type="image/jpeg">
-          <source srcset="/assets/images/xiding/photo-01.png" type="image/png">
-          <img src="/assets/images/xiding/photo-01.svg" alt="南海學園紅磚建築與荷花池" loading="lazy">
+          <source srcset="{{ '/assets/images/xiding/photo-01.jpg' | relative_url }}" type="image/jpeg">
+          <source srcset="{{ '/assets/images/xiding/photo-01.png' | relative_url }}" type="image/png">
+          <img src="{{ '/assets/images/xiding/photo-01.svg' | relative_url }}" alt="南海學園紅磚建築與荷花池" loading="lazy">
         </picture>
         <figcaption>南海學園紅磚建築與荷花池</figcaption>
       </figure>
       <figure>
         <picture>
-          <source srcset="/assets/images/xiding/photo-02.jpg" type="image/jpeg">
-          <source srcset="/assets/images/xiding/photo-02.png" type="image/png">
-          <img src="/assets/images/xiding/photo-02.svg" alt="圓頂建築與塔樓遠景" loading="lazy">
+          <source srcset="{{ '/assets/images/xiding/photo-02.jpg' | relative_url }}" type="image/jpeg">
+          <source srcset="{{ '/assets/images/xiding/photo-02.png' | relative_url }}" type="image/png">
+          <img src="{{ '/assets/images/xiding/photo-02.svg' | relative_url }}" alt="圓頂建築與塔樓遠景" loading="lazy">
         </picture>
         <figcaption>圓頂建築與塔樓遠景</figcaption>
       </figure>
       <figure>
         <picture>
-          <source srcset="/assets/images/xiding/photo-03.jpg" type="image/jpeg">
-          <source srcset="/assets/images/xiding/photo-03.png" type="image/png">
-          <img src="/assets/images/xiding/photo-03.svg" alt="塔樓與庭院綠意" loading="lazy">
+          <source srcset="{{ '/assets/images/xiding/photo-03.jpg' | relative_url }}" type="image/jpeg">
+          <source srcset="{{ '/assets/images/xiding/photo-03.png' | relative_url }}" type="image/png">
+          <img src="{{ '/assets/images/xiding/photo-03.svg' | relative_url }}" alt="塔樓與庭院綠意" loading="lazy">
         </picture>
         <figcaption>塔樓與庭院綠意</figcaption>
       </figure>
       <figure>
         <picture>
-          <source srcset="/assets/images/xiding/photo-04.jpg" type="image/jpeg">
-          <source srcset="/assets/images/xiding/photo-04.png" type="image/png">
-          <img src="/assets/images/xiding/photo-04.svg" alt="塔樓環景與山景遠眺" loading="lazy">
+          <source srcset="{{ '/assets/images/xiding/photo-04.jpg' | relative_url }}" type="image/jpeg">
+          <source srcset="{{ '/assets/images/xiding/photo-04.png' | relative_url }}" type="image/png">
+          <img src="{{ '/assets/images/xiding/photo-04.svg' | relative_url }}" alt="塔樓環景與山景遠眺" loading="lazy">
         </picture>
         <figcaption>塔樓環景與山景遠眺</figcaption>
       </figure>
